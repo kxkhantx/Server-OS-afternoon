@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140027
+timestamp: 2026-09-01T06:58:25Z
+hostname: ubuntu
+---[user: getent passwd]---
+noah109:x:1002:1004::/home/noah109:/bin/bash
+---[group: getent group]---
+ops:x:1003:noah109
+---[user-in-group: id]---
+uid=1002(noah109) gid=1004(noah109) groups=1004(noah109),1003(ops)
+---[file stat: home file mode/owner]---
+/home/noah109/report_7727.txt mode=644 owner=root group=root
+---[sshd effective config]---
+port 2565
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: a65ffa9dfe0b83a41b8762165d9b40ad051f6b634f5d5e4bca981e9fd5e9ddc8
+===END LAB1 SUBMISSION===
